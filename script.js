@@ -5,7 +5,7 @@ const destinations = [
     {
         name: "Paris, France",
         // category: "Cities",
-        image: "images/France.jpg",
+        image: "Images/France.jpg",
         description: "Known for its famous landmarks, beautiful streets, and delicious food.",
         details: "Visit the Eiffel Tower, try French croissants, and explore the Louvre Museum.",
         rating: 5,
@@ -14,7 +14,7 @@ const destinations = [
     {
         name: "Playa del Carmen, Mexico",
         // category: "Beaches",
-        image: "images/Mexico.jpg",
+        image: "Images/Mexico.jpg",
         description: "Known for its beaches, shopping areas, water activities, and food.",
         details: "Enjoy snorkeling, try real Mexican food, and swim with dolphins.",
         rating: 5,
