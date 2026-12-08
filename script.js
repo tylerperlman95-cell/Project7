@@ -23,7 +23,7 @@ const destinations = [
     {
         name: "Los Angeles, California",
         // category: "Cities",
-        image: "images/LosAngeles.jpg",
+        image: "Images/LosAngeles.jpg",
         description: "Known for its celebrity landmarks and the Hollywood Sign.",
         details: "Walk the Hollywood Walk of Fame, Visit the Hollywood Sign, and Explore Universal Studios.",
         rating: 4,
@@ -32,7 +32,7 @@ const destinations = [
     {
         name: "Orlando, Florida",
         // category: "Cities",
-        image: "images/Florida.jpg",
+        image: "Images/Florida.jpg",
         description: "Known for its amazing theme parks.",
         details: "Visit SeaWorld, Walt Disney World, and Disney Springs.",
         rating: 5,
@@ -41,7 +41,7 @@ const destinations = [
     {
         name: "Tokyo, Japan",
         // category: "Cities",
-        image: "images/Japan.jpg",
+        image: "Images/Japan.jpg",
         description: "Known for its technology, culture, and exciting attractions.",
         details: "Explore Shibuya Crossing, visit Senso-ji Temple, and explore Akihabara.",
         rating: 5,
@@ -50,7 +50,7 @@ const destinations = [
     {
         name: "New York, New York",
         // category: "Cities",
-        image: "images/NewYork.jpg",
+        image: "Images/NewYork.jpg",
         description: "Known for the Statue of Liberty, Broadway, and shops.",
         details: "Visit Times Square, see the Statue of Liberty, and explore Central Park.",
         rating: 4,
